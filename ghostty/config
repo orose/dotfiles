@@ -1,4 +1,4 @@
-theme = dark:Gruvbox Material Dark,light:Gruvbox Material Light
+theme = dark:Gruvbox Material Dark,light:Gruvbox Light Hard
 font-family = "FiraCode Nerd Font Mono"
 
 macos-titlebar-style = tabs
