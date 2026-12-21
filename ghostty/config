@@ -1,9 +1,9 @@
 theme = dark:Gruvbox Material Dark,light:Gruvbox Light Hard
 font-family = "FiraCode Nerd Font Mono"
 
-macos-titlebar-style = tabs
+# macos-titlebar-style = tabs
 # Egen fullskjerm uten tittel- og tab-linje
-macos-non-native-fullscreen = true
+# macos-non-native-fullscreen = true
 
 # Gjennomsiktighet + blur
 background-opacity = 0.80
@@ -11,3 +11,8 @@ background-blur = 20
 background-opacity-cells = true
 
 keybind = cmd+shift+o=toggle_background_opacity
+
+keybind = super+shift+h=goto_split:left
+keybind = super+shift+j=goto_split:down
+keybind = super+shift+k=goto_split:up
+keybind = super+shift+l=goto_split:right
